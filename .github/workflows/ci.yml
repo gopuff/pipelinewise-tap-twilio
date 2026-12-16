@@ -6,6 +6,9 @@ on:
     branches:
       - master
 
+permissions:
+  contents: read
+
 jobs:
   lint_and_test:
     name: Linting and Testing (Python ${{ matrix.python-version }})
