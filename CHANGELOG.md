@@ -1,6 +1,6 @@
 Unreleased
 -------------------
-- CI runs pylint and unit tests on Python 3.12 and 3.13, on current actions; pylint is `>=4.1,<5`.
+- CI runs pylint and unit tests on Python 3.12 and 3.13, on current actions; pylint is pinned to `~=4.2.0`.
 - Remove the PyPI publish workflow. This fork is installed from git tags, never from PyPI.
 
 1.1.4 (2026-08-03)
@@ -8,6 +8,7 @@ Unreleased
 First gopuff release tag (`v1.1.4`, on merge commit `5ac50a48`). Covers everything since upstream 1.1.2:
 - Python 3.12 support: `requests` and `singer-python` unpinned, the singer-python fork swapped for upstream (1.1.3).
 - Quieter INFO logging for long-running syncs, and METRIC HTTP logs suppressed under Meltano (`8d1390d`, `94fcfbf`, `a0cc902`).
+- Upstream's unreleased AP-1039 (`3075604`): Twilio API errors now include the response `message` (was a `messate` typo), exceptions are chained, and CI moved from CircleCI to GitHub Actions.
 
 1.1.2 (2021-03-16)
 -------------------

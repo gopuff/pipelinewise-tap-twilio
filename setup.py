@@ -23,7 +23,7 @@ setup(name='pipelinewise-tap-twilio',
       ],
       extras_require={
           'test': [
-              'pylint>=4.1,<5',
+              'pylint~=4.2.0',
               'pytest>=6.2.0'
           ]
       },

@@ -7,8 +7,6 @@ We thank all in the open-source community, that over the past 6 years, have help
 
 # pipelinewise-tap-twilio
 
-[![PyPI version](https://badge.fury.io/py/pipelinewise-tap-twilio.svg)](https://badge.fury.io/py/pipelinewise-tap-twilio)
-[![PyPI - Python Version](https://img.shields.io/pypi/pyversions/pipelinewise-tap-twilio.svg)](https://pypi.org/project/pipelinewise-tap-twilio/)
 [![License: MIT](https://img.shields.io/badge/License-AGPLv3-yellow.svg)](https://opensource.org/licenses/AGPL-3.0)
 
 [Singer](https://www.singer.io/) tap that extracts data from a [Twilio API](https://www.twilio.com/) and produces JSON-formatted data following the [Singer spec](https://github.com/singer-io/getting-started/blob/master/docs/SPEC.md).
@@ -432,7 +430,7 @@ make venv pylint
 This fork is installed from git tags (`pip install git+https://github.com/gopuff/pipelinewise-tap-twilio.git@vX.Y.Z`),
 never from PyPI. Versions continue from upstream 1.1.2 using semver: minor for behavior changes, patch for fixes.
 
-1. In the PR with the change, bump `version` in `setup.py` and add a `CHANGELOG.md` entry.
+1. In the PR with the change, bump `version` in `setup.py` and add a `CHANGELOG.md` entry. CI- or docs-only changes skip the bump and add their entry under `Unreleased`; the next release renames that heading to its version.
 2. Merge once CI passes.
 3. Tag the merge commit and push the tag:
 ```
